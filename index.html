@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alex Styles - Graphic Designer Portfolio">
+    <title>Alex Styles | Graphic Designer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <h1 class="logo">Alex Styles</h1>
+                <nav class="nav-menu">
+                    <a href="#about" class="nav-link" data-tooltip="Learn more about Alex">About</a>
+                    <a href="#portfolio" class="nav-link" data-tooltip="View creative projects">Portfolio</a>
+                    <a href="#contact" class="nav-link" data-tooltip="Get in touch">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Creative Design Solutions</h2>
+                <p class="hero-subtitle">Transforming ideas into compelling visual experiences</p>
+                <a href="#portfolio" class="cta-button">Explore My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm Alex Styles, a passionate graphic designer with 6+ years of experience creating 
+                        impactful visual designs. My expertise spans brand identity, digital design, and 
+                        print materials.
+                    </p>
+                    <p>
+                        I believe in the power of design to communicate stories and create meaningful connections 
+                        between brands and their audiences. Each project is an opportunity to blend creativity with 
+                        strategic thinking.
+                    </p>
+                    <div class="skills">
+                        <h3>Core Skills</h3>
+                        <ul class="skills-list">
+                            <li>Brand Identity Design</li>
+                            <li>UI/UX Design</li>
+                            <li>Digital Illustration</li>
+                            <li>Print Design</li>
+                            <li>Motion Graphics</li>
+                            <li>Web Design</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">Portfolio Photo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-card" data-project-id="1">
+                    <div class="card-image">
+                        <div class="image-placeholder">Project 1</div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Brand Identity - Tech Startup</h3>
+                        <p class="card-description">Complete brand identity design including logo, color palette, and brand guidelines for a modern tech startup.</p>
+                        <p class="card-tags">Brand Design, Logo, Guidelines</p>
+                        <button class="view-project-btn" data-project-id="1">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card" data-project-id="2">
+                    <div class="card-image">
+                        <div class="image-placeholder">Project 2</div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">E-Commerce Platform UI</h3>
+                        <p class="card-description">User-centered design for a contemporary e-commerce platform with an intuitive interface and seamless checkout flow.</p>
+                        <p class="card-tags">UI Design, UX, Web</p>
+                        <button class="view-project-btn" data-project-id="2">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-card" data-project-id="3">
+                    <div class="card-image">
+                        <div class="image-placeholder">Project 3</div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Digital Illustration Campaign</h3>
+                        <p class="card-description">Custom digital illustrations for a seasonal marketing campaign that increased brand engagement by 45%.</p>
+                        <p class="card-tags">Illustration, Marketing, Digital</p>
+                        <button class="view-project-btn" data-project-id="3">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-card" data-project-id="4">
+                    <div class="card-image">
+                        <div class="image-placeholder">Project 4</div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Print Collateral Design</h3>
+                        <p class="card-description">Comprehensive print design suite including business cards, letterheads, and marketing brochures for corporate clients.</p>
+                        <p class="card-tags">Print Design, Branding</p>
+                        <button class="view-project-btn" data-project-id="4">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="portfolio-card" data-project-id="5">
+                    <div class="card-image">
+                        <div class="image-placeholder">Project 5</div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Motion Graphics Intro</h3>
+                        <p class="card-description">Dynamic motion graphics and animated introductions for video content and social media presence.</p>
+                        <p class="card-tags">Motion Graphics, Animation, Video</p>
+                        <button class="view-project-btn" data-project-id="5">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="portfolio-card" data-project-id="6">
+                    <div class="card-image">
+                        <div class="image-placeholder">Project 6</div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Website Redesign</h3>
+                        <p class="card-description">Complete redesign of a corporate website focusing on modern aesthetics and improved user experience.</p>
+                        <p class="card-tags">Web Design, Redesign, UX</p>
+                        <button class="view-project-btn" data-project-id="6">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have a project in mind? Let's create something amazing together.</p>
+            
+            <div class="contact-wrapper">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Project Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Your project topic">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:hello@alexstyles.com">hello@alexstyles.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Location</h3>
+                        <p>New York, USA</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Social</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Dribbble</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Alex Styles. All rights reserved. | Designed & Developed with creativity</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Project Details -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-header">
+                <h2 id="modalTitle">Project Title</h2>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="image-placeholder">Project Image</div>
+                </div>
+                <div class="modal-text">
+                    <p id="modalDescription">Project description goes here.</p>
+                    <div class="modal-details">
+                        <div class="detail-item">
+                            <h4>Challenge</h4>
+                            <p id="modalChallenge">The design challenge for this project...</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Solution</h4>
+                            <p id="modalSolution">The creative solution implemented...</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Results</h4>
+                            <p id="modalResults">The measurable results and impact...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <script>
+        // Project data for modal
+        const projectData = {
+            1: {
+                title: "Brand Identity - Tech Startup",
+                description: "Complete brand identity design including logo, color palette, and brand guidelines for a modern tech startup.",
+                challenge: "Creating a distinctive brand identity that would stand out in the competitive tech industry while appealing to both investors and users.",
+                solution: "Developed a modern, minimalist logo with a vibrant color palette and comprehensive brand guidelines that ensure consistency across all touchpoints.",
+                results: "Successfully increased brand recognition by 60% and helped attract Series A funding within 6 months."
+            },
+            2: {
+                title: "E-Commerce Platform UI",
+                description: "User-centered design for a contemporary e-commerce platform with an intuitive interface and seamless checkout flow.",
+                challenge: "Reducing cart abandonment rates which were at 45% and improving the overall user experience.",
+                solution: "Redesigned the checkout process with progressive disclosure, implemented one-click purchasing, and added product personalization features.",
+                results: "Reduced cart abandonment to 18% and increased average order value by 32%."
+            },
+            3: {
+                title: "Digital Illustration Campaign",
+                description: "Custom digital illustrations for a seasonal marketing campaign that increased brand engagement by 45%.",
+                challenge: "Create unique visual assets that resonate with a younger demographic while maintaining brand consistency.",
+                solution: "Developed a series of custom illustrations with a distinctive art style and animated them for social media campaigns.",
+                results: "Achieved 45% increase in engagement, 120K shares on social media, and led to 25% growth in followers."
+            },
+            4: {
+                title: "Print Collateral Design",
+                description: "Comprehensive print design suite including business cards, letterheads, and marketing brochures for corporate clients.",
+                challenge: "Design professional print materials that elevate the client's corporate image while maintaining practicality.",
+                solution: "Created a sophisticated design system with elegant typography, premium color choices, and strategic use of whitespace.",
+                results: "Successfully positioned the client as a premium service provider and increased client inquiries by 40%."
+            },
+            5: {
+                title: "Motion Graphics Intro",
+                description: "Dynamic motion graphics and animated introductions for video content and social media presence.",
+                challenge: "Design eye-catching animated sequences that maintain brand identity while capturing viewer attention in the first 3 seconds.",
+                solution: "Created smooth, professional animations using modern motion design principles with a custom soundtrack integration.",
+                results: "Achieved 85% average view-through rate and became the most watched content on their YouTube channel."
+            },
+            6: {
+                title: "Website Redesign",
+                description: "Complete redesign of a corporate website focusing on modern aesthetics and improved user experience.",
+                challenge: "Modernize an outdated website while preserving essential functionality and improving conversion rates.",
+                solution: "Implemented a mobile-first responsive design, improved loading speeds, and reorganized content hierarchy for better navigation.",
+                results: "Increased page load speed by 60%, improved mobile conversion rate by 35%, and reduced bounce rate by 28%."
+            }
+        };
+
+        // Modal functionality
+        const modal = document.getElementById('projectModal');
+        const modalOverlay = document.getElementById('modalOverlay');
+        const closeBtn = document.getElementById('closeModal');
+        const viewProjectBtns = document.querySelectorAll('.view-project-btn');
+
+        viewProjectBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const projectId = this.getAttribute('data-project-id');
+                const project = projectData[projectId];
+                
+                if (project) {
+                    document.getElementById('modalTitle').textContent = project.title;
+                    document.getElementById('modalDescription').textContent = project.description;
+                    document.getElementById('modalChallenge').textContent = project.challenge;
+                    document.getElementById('modalSolution').textContent = project.solution;
+                    document.getElementById('modalResults').textContent = project.results;
+                    
+                    modal.classList.add('active');
+                    modalOverlay.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+        });
+
+        closeBtn.addEventListener('click', closeModal);
+        modalOverlay.addEventListener('click', closeModal);
+
+        function closeModal() {
+            modal.classList.remove('active');
+            modalOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+
+        // Tooltip functionality
+        const tooltipElements = document.querySelectorAll('[data-tooltip]');
+        tooltipElements.forEach(element => {
+            element.addEventListener('mouseenter', function() {
+                const tooltip = document.createElement('div');
+                tooltip.className = 'tooltip';
+                tooltip.textContent = this.getAttribute('data-tooltip');
+                document.body.appendChild(tooltip);
+                
+                const rect = this.getBoundingClientRect();
+                tooltip.style.top = (rect.top - tooltip.offsetHeight - 8) + 'px';
+                tooltip.style.left = (rect.left + rect.width / 2 - tooltip.offsetWidth / 2) + 'px';
+                
+                setTimeout(() => tooltip.classList.add('active'), 10);
+                
+                this.tooltip = tooltip;
+            });
+
+            element.addEventListener('mouseleave', function() {
+                if (this.tooltip) {
+                    this.tooltip.classList.remove('active');
+                    setTimeout(() => this.tooltip.remove(), 300);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
